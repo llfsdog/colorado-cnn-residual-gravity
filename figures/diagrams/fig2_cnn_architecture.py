@@ -1,168 +1,56 @@
-#!/usr/bin/env python3
-"""Fig. 2 — CNN architecture for residual gravity (revised labels + optional log-variance head)."""
-import sys
+"""Render the full CNN (Table III, E) as a vector diagram and 600 dpi PNG."""
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from figstyle import plt, DOUBLE, save
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle
-import numpy as np
+import sys
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle,FancyBboxPatch
+plt.rcParams.update({'font.family':'DejaVu Sans','pdf.fonttype':42})
+fig,ax=plt.subplots(figsize=(11.2,4.65))
+fig.subplots_adjust(0,0,1,1)
+ax.set(xlim=(0,1120),ylim=(465,0));ax.axis("off")
+conv,bn,tanh,pool,drop,proj,dense='#538e83','#658acb','#805f00','#006db4','#817e80','#10605b','#9b7400'
+def label(x,y,s,size=13,c='black',rot=0,ha="center"):
+    ax.text(x,y,s,ha=ha,va='center',fontsize=size,color=c,rotation=rot)
+def box(x,y,w,h,c,txt='',size=13,rot=0):
+    ax.add_patch(Rectangle((x,y),w,h,color=c,lw=0))
+    if txt:label(x+w/2,y+h/2,txt,size,'white',rot)
+def outline(x,y,w,h,c,rad=12):
+    ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0,rounding_size='+str(rad),ec=c,fill=False,lw=1,ls=(0,(4,3))))
+def arrow(x,t,y=320,u=320):
+    ax.annotate('',(t,u),(x,y),arrowprops=dict(arrowstyle='-|>',lw=1.15,color='k',shrinkA=0,shrinkB=0))
+def bars(x,items,y=229,h=182):
+    for i,(c,s) in enumerate(items):box(x+26*i,y,25,h,c,s,13,-90)
+for y in (49,260):
+    for j in range(6):box(6+j*5,y+j*5,72,66,str(.94-.06*j))
+for j,s in enumerate(['Terrain','Smoothed Terrain','Land cover type','Crustal thickness','Sediment thickness','Moho depth']):
+    label(122,31+25*j,'•   '+s,13,ha='left')
+for j,(c,s,t) in enumerate([(conv,'Conv1','kernel size=3  stride=1  padding=1'),(pool,'Pooling','kernel size=2  stride=2'),(proj,'Conv2','kernel size=1  stride=1')]):
+    box(661,14+55*j,102,33,c,s,14);label(774,31+55*j,t,13,ha='left')
+arrow(103,145)
+bars(146,[(conv,'Conv1'),(tanh,'Tanh'),(bn,'BN')])
+pd=[(pool,'Pooling'),(drop,'Dropout (0.2)')]
+arrow(224,276);bars(277,pd);arrow(329,390)
+outline(345,30,291,389,'#4e77dc',32);label(490,13,'residual block',14)
+bars(391,[(conv,'Conv1'),(bn,'BN'),(tanh,'Tanh'),(conv,'Conv1'),(bn,'BN')])
+bars(391,[(proj,'Conv2'),(bn,'BN')],41,181)
+for i,s in enumerate(['kernel size=1','stride=1','36×36×32']):label(522,56+26*i,s,14)
+ax.plot([359,359,390],[320,132,132],color='k',lw=1.1)
+ax.plot([444,555],[132,132],color='k',lw=1.1)
+arrow(555,555,132,308);ax.plot([521,544],[320,320],color='k',lw=1.1)
+label(555,319,'⊕',16);arrow(566,585);bars(586,[(tanh,'Tanh')])
+arrow(611,656);bars(657,pd);arrow(709,727)
+outline(728,229,37,182,'#4e77dc',7);label(746,320,'18×18×64',13,rot=-90)
+arrow(766,785);bars(786,pd);arrow(838,850)
+bars(851,[('#647f9f','Flatten')]);box(800,183,127,26,dense,'Position (3)')
+arrow(905,905,210,308);ax.plot([876,894],[320,320],color='k',lw=1)
+label(905,318,'∥',14);arrow(914,926)
+outline(920,220,90,199,'#d97038')
+bars(926,[(dense,'FC1 (256)'),(tanh,'Tanh'),(drop,'Dropout (0.2)')])
+arrow(1004,1023);outline(1024,220,49,199,'#d97038',8)
+label(1037,320,'FC2 (128) + Tanh',11.8,rot=-90);label(1059,320,'Dropout (0.1)',11.8,rot=-90)
+arrow(1073,1089);bars(1090,[(dense,'residual gravity')])
+for x,t in [(57,'72×72×13'),(183,'72×72×16'),(301,'36×36×16'),(469,'36×36×32'),(682,'18×18×32'),(811,'9×9×64'),(947,'(5184+3)×256'),(1081,'128×1')]:label(x,446,t,13.5)
+out=Path(sys.argv[1]) if len(sys.argv)>1 else Path('Fig2')
+for ext in ('.png','.pdf'):fig.savefig(out.with_suffix(ext),dpi=600)
 
-fig = plt.figure(figsize=(DOUBLE, 2.85))
-ax = fig.add_axes([0.01, 0.06, 0.98, 0.90])
-ax.set_xlim(0, 100)
-ax.set_ylim(0, 40)
-ax.axis('off')
-
-# palette matching the original slide
-COL = {
-    'conv1': '#5E988C',
-    'conv2': '#2E6B8A',
-    'bn': '#A8C5E2',
-    'tanh': '#C4A35A',
-    'pool': '#0070C0',
-    'drop': '#9A9A9A',
-    'flat': '#B0A8B9',
-    'fc': '#D4A84B',
-    'out': '#D4A84B',
-    'pos': '#D4A84B',
-}
-
-
-def block(x, y, w, h, text, fc, fs=6.5, rotation=90):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='square,pad=0',
-                                fc=fc, ec='white', lw=0.6, zorder=2))
-    ax.text(x + w / 2, y + h / 2, text, ha='center', va='center', fontsize=fs,
-            color='white', fontweight='bold', rotation=rotation, zorder=3)
-
-
-def arrow(x1, y1, x2, y2):
-    ax.add_patch(FancyArrowPatch((x1, y1), (x2, y2), arrowstyle='-|>', mutation_scale=8,
-                                 color='#222222', lw=0.9, zorder=1))
-
-
-def dim(x, text):
-    ax.text(x, 3.2, text, ha='center', va='center', fontsize=5.5, color='#333333')
-
-
-# legend
-lx, ly = 72, 36.5
-for i, (name, c) in enumerate([('Conv1', 'conv1'), ('Pooling', 'pool'), ('Conv2', 'conv2')]):
-    ax.add_patch(Rectangle((lx + i * 9, ly), 1.6, 1.6, fc=COL[c], ec='none'))
-    ax.text(lx + i * 9 + 2.0, ly + 0.8, name, va='center', fontsize=6)
-
-# input stack cartoon
-for i in range(6):
-    ax.add_patch(Rectangle((1.2 + i * 0.35, 12 + i * 0.9), 4.2, 8.5,
-                           fc='#E8E8E8', ec='#888888', lw=0.5, zorder=2))
-ax.text(4.5, 28.5, '72×72×6', ha='center', fontsize=6)
-ax.text(4.5, 8.5, '• Terrain\n• REF\n• Land cover\n• Crust / Sed / Moho',
-        ha='center', va='top', fontsize=5, linespacing=1.25)
-arrow(6.5, 20, 8.8, 20)
-
-# Conv1-BN-Tanh
-x = 9.0
-for lab, c, w in [('Conv1', 'conv1', 2.0), ('BN', 'bn', 1.6), ('Tanh', 'tanh', 1.8)]:
-    block(x, 11, w, 18, lab, COL[c])
-    x += w
-dim(11.5, '72×72×16')
-arrow(x, 20, x + 1.2, 20)
-x += 1.4
-
-# Pool + Dropout
-block(x, 11, 2.0, 18, 'Pooling', COL['pool']); x += 2.0
-block(x, 11, 2.2, 18, 'Dropout\n(0.2)', COL['drop'], fs=5.5); x += 2.2
-dim(x - 2.1, '36×36×16')
-arrow(x, 20, x + 1.0, 20)
-x += 1.2
-
-# residual block 1 (dashed)
-rb_x0 = x - 0.4
-for lab, c, w in [('Conv1', 'conv1', 1.8), ('BN', 'bn', 1.4), ('Tanh', 'tanh', 1.6),
-                  ('Conv1', 'conv1', 1.8), ('BN', 'bn', 1.4)]:
-    block(x, 11, w, 18, lab, COL[c], fs=6)
-    x += w
-# skip path Conv2
-block(rb_x0 + 1.5, 30.2, 1.8, 5.5, 'Conv2', COL['conv2'], fs=5.5, rotation=0)
-block(rb_x0 + 3.4, 30.2, 1.4, 5.5, 'BN', COL['bn'], fs=5.5, rotation=0)
-ax.annotate('', xy=(x - 0.2, 29.5), xytext=(rb_x0 + 1.5, 30.2),
-            arrowprops=dict(arrowstyle='-', color='#444', lw=0.7,
-                            connectionstyle='angle,angleA=0,angleB=90,rad=0'))
-block(x, 11, 1.6, 18, 'Tanh', COL['tanh'], fs=6); x += 1.6
-ax.add_patch(FancyBboxPatch((rb_x0 - 0.3, 10.2), x - rb_x0 + 0.1, 26.2,
-                            boxstyle='round,pad=0.15,rounding_size=0.5',
-                            fc='none', ec='#2E86C1', lw=1.0, ls='--', zorder=4))
-ax.text((rb_x0 + x) / 2, 37.2, 'residual block', ha='center', fontsize=6, color='#2E86C1')
-dim((rb_x0 + x) / 2, '36×36×32')
-arrow(x, 20, x + 1.0, 20)
-x += 1.2
-
-# pool drop
-block(x, 11, 1.8, 18, 'Pooling', COL['pool'], fs=6); x += 1.8
-block(x, 11, 1.8, 18, 'Dropout', COL['drop'], fs=5.5); x += 1.8
-dim(x - 1.8, '18×18×32')
-arrow(x, 20, x + 0.9, 20)
-x += 1.1
-
-# residual block 2 (compact)
-rb2 = x - 0.2
-block(x, 11, 1.6, 18, '…', COL['conv1'], fs=8); x += 1.6
-ax.add_patch(FancyBboxPatch((rb2 - 0.25, 10.2), 2.2, 19.5,
-                            boxstyle='round,pad=0.1,rounding_size=0.4',
-                            fc='none', ec='#2E86C1', lw=0.9, ls='--', zorder=4))
-arrow(x, 20, x + 0.9, 20)
-x += 1.1
-
-block(x, 11, 1.8, 18, 'Pooling', COL['pool'], fs=6); x += 1.8
-block(x, 11, 1.8, 18, 'Dropout', COL['drop'], fs=5.5); x += 1.8
-dim(x - 1.8, '9×9×64')
-arrow(x, 20, x + 0.9, 20)
-x += 1.1
-
-# Flatten + Position
-block(x, 11, 2.0, 18, 'Flatten', COL['flat'], fs=6); x += 2.0
-# position encoding
-ax.add_patch(FancyBboxPatch((x - 1.2, 30.5), 3.6, 5.0, boxstyle='square,pad=0',
-                            fc=COL['pos'], ec='white', lw=0.5, zorder=2))
-ax.text(x + 0.6, 33.0, 'Position (3)', ha='center', va='center', fontsize=5.5,
-        color='white', fontweight='bold', zorder=3)
-ax.annotate('', xy=(x - 1.0, 29), xytext=(x - 1.0, 20.5),
-            arrowprops=dict(arrowstyle='-|>', color='#222', lw=0.8, mutation_scale=7))
-dim(x - 1.0, '5184+3')
-arrow(x, 20, x + 0.9, 20)
-x += 1.1
-
-# FC head
-fc0 = x - 0.25
-for lab, c, w in [('FC1 (256)', 'fc', 2.2), ('Tanh', 'tanh', 1.5), ('Dropout\n(0.2)', 'drop', 2.0)]:
-    block(x, 11, w, 18, lab, COL[c], fs=5.5)
-    x += w
-ax.add_patch(FancyBboxPatch((fc0, 10.2), x - fc0 + 0.15, 19.5,
-                            boxstyle='round,pad=0.1,rounding_size=0.4',
-                            fc='none', ec='#E67E22', lw=0.9, ls='--', zorder=4))
-dim((fc0 + x) / 2, '(5184+3)×256')
-arrow(x, 20, x + 1.0, 20)
-x += 1.2
-
-# FC 128 (implied)
-ax.add_patch(FancyBboxPatch((x, 14), 1.5, 12, boxstyle='round,pad=0.05,rounding_size=0.3',
-                            fc='none', ec='#E67E22', lw=0.8, ls='--', zorder=2))
-ax.text(x + 0.75, 20, '128', ha='center', va='center', fontsize=6, rotation=90, color='#E67E22')
-arrow(x + 1.5, 20, x + 2.4, 20)
-x += 2.6
-
-# outputs
-block(x, 14.5, 2.2, 14, 'residual\ngravity', COL['out'], fs=6.5)
-ax.text(x + 1.1, 11.5, r'$\hat\mu$', ha='center', fontsize=7)
-# optional log-variance head (dashed)
-ax.add_patch(FancyBboxPatch((x + 2.6, 14.5), 2.2, 14,
-                            boxstyle='square,pad=0', fc='none', ec='#C0392B', lw=1.1, ls='--', zorder=2))
-ax.text(x + 3.7, 21.5, 'log-variance\n(optional)', ha='center', va='center', fontsize=5.5,
-        color='#C0392B', fontstyle='italic', rotation=90)
-ax.text(x + 3.7, 11.5, r'$s=\log\hat\sigma_a^{2}$', ha='center', fontsize=6, color='#C0392B')
-ax.text(x + 2.4, 7.5, 'heteroscedastic head (Sec. II-D)', ha='center', fontsize=5.5,
-        color='#C0392B', style='italic')
-dim(x + 1.1, '128→1')
-dim(x + 3.7, '128→1')
-
-save(fig, 'fig2_cnn_architecture')
-print('fig2 done')

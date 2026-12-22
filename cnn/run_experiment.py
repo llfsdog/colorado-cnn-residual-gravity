@@ -438,6 +438,14 @@ def run_config_seed(config_id, seed, args, lr=None):
 
     exp_folder = os.path.join(args.out, label, f'seed_{seed}', SCHEME_NAME)
     if args.skip_if_done and os.path.isfile(os.path.join(exp_folder, 'metrics_row.csv')):
+        if cfg.get('landcover_mode') == 'mode_onehot':
+            with open(os.path.join(exp_folder, 'run_config.json')) as handle:
+                saved = json.load(handle)
+            if (saved.get('landcover') != 'mode_onehot'
+                    or saved.get('channel_names') != list(cfg['channel_names'])
+                    or sorted(saved.get('active_channels', [])) != sorted(cfg['active_channels'])
+                    or sorted(saved.get('skip_norm_channels', [])) != sorted(cfg['skip_norm_channels'])):
+                raise ValueError('Incompatible archived inputs. Choose a fresh CRG_RESULTS directory.')
         print(f'Skip existing: {label} seed={seed}')
         return None
     lock = exp_folder + '.lock'

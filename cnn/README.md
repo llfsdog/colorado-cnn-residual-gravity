@@ -22,9 +22,9 @@ The run scripts read the split indices from `splits/` (`--split-file`); without 
 `run_experiment.py` regenerates the same splits with `common/spatial_split.py`.
 
 Configurations (`experiment_config.CONFIGS`): `A_pos_only` (position only), `B_dem` (DEM), `C_dem_ref`
-(DEM + REF), `D_dem_ref_lc` (+ land cover), `E_all` (all six channels: REF, DEM, land cover, crustal
+(DEM + REF), `D_dem_ref_lc` (+ land cover), `E_all` (13 channels from six rasters including REF, DEM, land cover, crustal
 thickness, sediment thickness, Moho depth) and the leave-one-out configurations `F_drop_*`.
-Disabled channels are set to zero after normalisation.
+A–C retain six slots. D uses ten. In E and F1–F6 the eight class indicators occupy slots 2–9 (zero-based). They remain binary. Disabled channels are set to zero after preprocessing.
 
 Single run, e.g. the DEM-only CNN on the blocked split, seed 42:
 
@@ -33,4 +33,4 @@ python cnn/run_experiment.py --config B_dem --seeds 42 --split block --norm-stat
     --split-file splits/block/seed_{seed}.npz
 ```
 
-`run_onehot.sh` adds the 20 response-only D-OH/E-OH runs; see `../docs/REVIEWER_CODE_MAP.md`.
+Run `python cnn/verify_onehot.py` before training to check the class maps, masks and fixed partitions.

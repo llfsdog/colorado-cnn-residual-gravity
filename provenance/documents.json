@@ -1,16 +1,16 @@
 {
-  "assembled": "2026-12-22",
+  "assembled": "2026-12-23",
   "documents": [
     {
-      "source": "revision_jstars/submission_jstars_20261215_onehot/JSTARS_manuscript_12-19_final.docx",
-      "bytes": 22527695,
-      "sha256": "d80a92633421f771b56fe988da45c35746e9c58b27f71b5ed2815fe7da54929a",
+      "source": "submission_jstars_20261215_onehot/onehot_final_20261223/JSTARS_clean.docx",
+      "bytes": 21667931,
+      "sha256": "b5cb2cdded55bd39b5f3f4f610cc60499d4ae8ed8b671d826e4646dea21f6772",
       "included": false
     },
     {
-      "source": "revision_jstars/submission_jstars_20261215_onehot/Response_to_Reviewers.docx",
-      "bytes": 29665,
-      "sha256": "b0239344fdfc33954e7d545d0378b35096841dcfd0ee4433b4e0801cba068023",
+      "source": "submission_jstars_20261215_onehot/onehot_final_20261223/Response_to_Reviewers_clean.docx",
+      "bytes": 29911,
+      "sha256": "d883ceeea5ee49f1d0f0242a92776f31c7eed3bc9a60833c1602577470a152b1",
       "included": false
     }
   ]

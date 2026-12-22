@@ -1,5 +1,5 @@
 {
-  "mc_dir": "revision_jstars/cnn_blocked/results_v3lc/random_paper/E_all/seed_42/Uniform_Weights/mc_dropout",
+  "mc_dir": "random/E_all/seed_42/Uniform_Weights/mc_dropout",
   "sigma_key": "pred_sigma",
   "n_val": 4570,
   "n_test": 11423,
@@ -8,60 +8,60 @@
     0.05,
     20.0
   ],
-  "tau_val": 2.0789397331652357,
-  "tau_val_objective_on_val": 0.019960851455173463,
-  "tau_val_nll": 2.085824596018013,
-  "tau_test_LEAKY_reference": 2.109345720122166,
-  "tau_test_objective_on_test": 0.013923058556280423,
+  "tau_val": 2.0351348242851235,
+  "tau_val_objective_on_val": 0.029765999498686812,
+  "tau_val_nll": 2.1479724200403414,
+  "tau_test_LEAKY_reference": 2.069132906678509,
+  "tau_test_objective_on_test": 0.0352373028617734,
   "val_raw": {
-    "binned_objective": 0.9146296045819872,
-    "coverage_68": 0.46367614879649893,
-    "coverage_95": 0.7363238512035011,
-    "nll": 2.8974421190902366,
-    "sigma_mean": 0.8496183036062337,
-    "rmse": 1.8280027967957313,
-    "pearson_sigma_abs_error": 0.2944450455403031,
-    "spearman_sigma_abs_error": 0.27983045978415
+    "binned_objective": 0.8633158686453326,
+    "coverage_68": 0.4522975929978118,
+    "coverage_95": 0.7291028446389497,
+    "nll": 3.0071707681293227,
+    "sigma_mean": 0.8431411959475449,
+    "rmse": 1.8032624589567505,
+    "pearson_sigma_abs_error": 0.29174073229676223,
+    "spearman_sigma_abs_error": 0.2831191222851825
   },
   "test_raw": {
-    "binned_objective": 0.960497538140368,
-    "coverage_68": 0.4655519565788322,
-    "coverage_95": 0.7472642913420292,
-    "nll": 2.9496215566027364,
-    "sigma_mean": 0.8486164132731396,
-    "rmse": 1.85356833247648,
-    "pearson_sigma_abs_error": 0.3035583576718044,
-    "spearman_sigma_abs_error": 0.2908184579031463
+    "binned_objective": 0.9213074271974133,
+    "coverage_68": 0.4711546879103563,
+    "coverage_95": 0.7380723102512475,
+    "nll": 3.022033348935806,
+    "sigma_mean": 0.8411933158128178,
+    "rmse": 1.8312862570728374,
+    "pearson_sigma_abs_error": 0.2942055741108103,
+    "spearman_sigma_abs_error": 0.2729265512923184
   },
   "test_tau_val": {
-    "binned_objective": 0.014634172470890144,
-    "coverage_68": 0.7599579795150135,
-    "coverage_95": 0.9402958942484461,
-    "nll": 1.9670551353280132,
-    "sigma_mean": 1.7642223797697003,
-    "rmse": 1.85356833247648,
-    "pearson_sigma_abs_error": 0.30355835767180434,
-    "spearman_sigma_abs_error": 0.2908184579031463
+    "binned_objective": 0.036133314280082394,
+    "coverage_68": 0.7450757244156526,
+    "coverage_95": 0.9336426507922613,
+    "nll": 1.969280530025236,
+    "sigma_mean": 1.7119418109665392,
+    "rmse": 1.8312862570728374,
+    "pearson_sigma_abs_error": 0.2942055741108103,
+    "spearman_sigma_abs_error": 0.2729265512923184
   },
   "test_tau_val_nll": {
-    "binned_objective": 0.014348595346807264,
-    "coverage_68": 0.760570778254399,
-    "coverage_95": 0.9409086929878315,
-    "nll": 1.9669600413529646,
-    "sigma_mean": 1.7700649873897016,
-    "rmse": 1.85356833247648,
-    "pearson_sigma_abs_error": 0.30355835767180434,
-    "spearman_sigma_abs_error": 0.2908184579031463
+    "binned_objective": 0.04005558880545365,
+    "coverage_68": 0.7644226560448218,
+    "coverage_95": 0.9437100586535936,
+    "nll": 1.9658244895794315,
+    "sigma_mean": 1.8068600422882173,
+    "rmse": 1.8312862570728374,
+    "pearson_sigma_abs_error": 0.29420557411081033,
+    "spearman_sigma_abs_error": 0.2729265512923184
   },
   "test_tau_test_LEAKY": {
-    "binned_objective": 0.013923058556280423,
-    "coverage_68": 0.7633721439201611,
-    "coverage_95": 0.9424844611748228,
-    "nll": 1.966803591916052,
-    "sigma_mean": 1.7900253993631208,
-    "rmse": 1.85356833247648,
-    "pearson_sigma_abs_error": 0.30355835767180434,
-    "spearman_sigma_abs_error": 0.2908184579031463
+    "binned_objective": 0.0352373028617734,
+    "coverage_68": 0.7515538825177274,
+    "coverage_95": 0.9362689311039132,
+    "nll": 1.9675557952295852,
+    "sigma_mean": 1.7405407706263083,
+    "rmse": 1.8312862570728374,
+    "pearson_sigma_abs_error": 0.2942055741108102,
+    "spearman_sigma_abs_error": 0.2729265512923184
   },
-  "test_pearson_sigma_roughness": 0.6379599438498126
+  "test_pearson_sigma_roughness": 0.6166747867898944
 }

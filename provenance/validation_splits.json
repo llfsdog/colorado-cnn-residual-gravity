@@ -1,6 +1,6 @@
 {
-  "python_syntax": 74,
-  "shell_syntax": 13,
+  "python_syntax": 73,
+  "shell_syntax": 12,
   "sample_sha256": "a8e7c99594c139bb3280006395ca4d442beec9711cebec58bdefa7d83fca7bb2",
   "cleaned_stations": 57114,
   "splits": [

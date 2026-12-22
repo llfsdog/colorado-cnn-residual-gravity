@@ -79,6 +79,6 @@ def stats_dict(a):
 def save(fig, name):
     FIG.mkdir(parents=True, exist_ok=True)
     for ext in ('pdf', 'png'):
-        fig.savefig(FIG / f'{name}.{ext}', dpi=300, bbox_inches='tight', pad_inches=0.02)
+        fig.savefig(FIG / f'{name}.{ext}', dpi=600 if name in ('fig6_accuracy_vs_distance', 'fig7_mc_dropout_uncertainty') else 300, bbox_inches='tight', pad_inches=0.02)
     plt.close(fig)
     print('saved', FIG / name)

@@ -103,7 +103,7 @@ def run_points(model, pts, data_configs, ch_mean, ch_std, c_mean, c_std, active,
     return out
 
 
-def grid_channel_stats(pts, data_configs, slice_wide, chunk=256):
+def grid_channel_stats(pts, data_configs, slice_wide, chunk=256, skip_channels=()):
     """Group-B statistics over the evaluated points (original compute_channel_stats)."""
     proc = ChannelProcessor(slice_wide)
     n = len(data_configs)
@@ -116,7 +116,10 @@ def grid_channel_stats(pts, data_configs, slice_wide, chunk=256):
         s2 += np.square(flat).sum(0)
         cnt += flat.shape[0]
     mean = s1 / cnt
-    return mean, np.sqrt(np.maximum(s2 / cnt - mean ** 2, 1e-12))
+    std = np.sqrt(np.maximum(s2 / cnt - mean ** 2, 1e-12))
+    for channel in skip_channels:
+        mean[channel], std[channel] = 0.0, 1.0
+    return mean, std
 
 
 def roughness_raster(dem_config, window_deg=ROUGHNESS_WINDOW_DEG):
@@ -187,6 +190,12 @@ def main():
     # Runs written before the --orientation flag existed were legacy (row 0 assumed 33 N).
     orientation = cfg.get('orientation', 'legacy')
     data_configs, _ = load_raster_data(orientation, cfg.get('landcover', 'legacy'))
+    data_configs = data_configs[:cfg.get('in_channels', len(data_configs))]
+    assert len(data_configs) == len(ns['ch_mean_train'])
+    for part in ('train', 'val', 'test'):
+        for channel in cfg.get('skip_norm_channels', []):
+            assert ns[f'ch_mean_{part}'][channel] == 0
+            assert ns[f'ch_std_{part}'][channel] == 1
     check_orientation(x, data_configs, orientation)
     # roughness and grid heights are indexed from the same (possibly flipped) DEM array,
     # so they are consistent with the CNN inputs in both modes.
@@ -220,7 +229,8 @@ def main():
             chm, chs = ns['ch_mean_train'], ns['ch_std_train']
             cm, cs = ns['coord_mean_train'], ns['coord_std_train']
         else:  # paper Group B: statistics of the grid itself
-            chm, chs = grid_channel_stats(pts, data_configs, cfg['slice_wide'])
+            chm, chs = grid_channel_stats(pts, data_configs, cfg['slice_wide'],
+                                         skip_channels=cfg.get('skip_norm_channels', []))
             cm, cs = pts.mean(0), np.where(pts.std(0) < 1e-12, 1.0, pts.std(0))
         r = run_points(model, pts, data_configs, chm, chs, cm, cs, active, cfg['slice_wide'],
                        args.mc_samples, device, hetero)

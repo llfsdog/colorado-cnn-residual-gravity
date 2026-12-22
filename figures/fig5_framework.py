@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Final experimental workflow layout, updated 2026-12-19; scientific calculations unchanged."""
+"""Final experimental workflow layout, updated 2026-12-23; scientific calculations unchanged."""
 
 from __future__ import annotations
 
@@ -345,7 +345,7 @@ class Figure:
             self.header_geometry[key] = (title, pill)
             self.text(172 - width / 2, top + 3, SECTIONS[key], key, 6.5, True,
                       ha="center", color="white")
-        labels = ["57,114 samples", "identical splits for all methods",
+        labels = ["57,114 samples", "identical test points for all methods",
                   "LSC selected as residual predictor (IV-C)"]
         for left, right, label in zip("abc", "bcd", labels):
             bottom, top = STAGES[left][1], STAGES[right][0]
@@ -443,10 +443,11 @@ class Figure:
             self.patch_labels[name] = self.text(xx + 4.5, yy + 10.5, name, "a", 6,
                                                 ha="center", owner=patch_ax)
         self.input_column = [
-            self.text(149.2, 14.2, "CNN input", "a", 7, True),
-            self.text(149.2, 20.1, "6 channels", "a", 6.5),
-            self.text(149.2, 25.5, "72 × 72 px (0.6°)", "a", 6.5),
-            self.text(149.2, 31.0, r"+ position $(\varphi,\lambda,h)$", "a", 6.5),
+            self.text(149.2, 13.8, "Full CNN input", "a", 7, True),
+            self.text(149.2, 18.3, "6 rasters → 13 channels", "a", 6.0),
+            self.text(149.2, 22.8, "Land cover → 8 one-hot", "a", 6.0),
+            self.text(149.2, 27.3, "72 × 72 px (0.6°)", "a", 6.5),
+            self.text(149.2, 31.8, r"+ position $(\varphi,\lambda,h)$", "a", 6.5),
         ]
 
         self.rect(69, 35.6, 42, 4.2, "white", BLUE, 0.8, 1.1)
@@ -1005,7 +1006,7 @@ class Figure:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--patch-cache", type=Path,
-                        help="temporary six-channel crop cache; omitted for a full source-data rebuild")
+                        help="temporary six-raster crop cache; omitted for a full source-data rebuild")
     args = parser.parse_args()
     with np.load(ROOT / "lsc_stations_alldata.npz") as cleaned:
         stations = np.column_stack([cleaned["longitude"], cleaned["latitude"]])
@@ -1028,7 +1029,7 @@ def main():
     figure.qa()
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     figure.fig.savefig(OUTPUT, dpi=DPI, facecolor="white")
-    figure.fig.savefig(OUTPUT.with_suffix(".pdf"), facecolor="white")
+    figure.fig.savefig(OUTPUT.with_suffix(".pdf"), dpi=DPI, facecolor="white")
     plt.close(figure.fig)
     from PIL import Image
     with Image.open(OUTPUT) as image:

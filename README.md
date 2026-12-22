@@ -6,8 +6,8 @@ Code accompanying **Benchmarking CNN-Based Residual Gravity Modeling Against Lea
 Collocation: Distance-Resolved Validation and Input Ablation in Colorado**, by Baoyu Zhang,
 Meng Yang, Wanfeng Zhang, Weikai Li, Wei Feng, Yuan Yuan and Min Zhong.
 
-This snapshot was assembled on 2026-12-22 against `JSTARS_manuscript_12-19_final.docx`
-and the accompanying `Response_to_Reviewers.docx`. Document fingerprints and source-file
+This snapshot was assembled on 2026-12-23 against `JSTARS_clean.docx`
+and the accompanying `Response_to_Reviewers_clean.docx`. Document fingerprints and source-file
 provenance are recorded in [provenance/](provenance/). Publication status and DOI are not
 asserted by this snapshot. [中文说明](README_zh.md).
 
@@ -23,7 +23,7 @@ the DNN-RTM surrogate is used in the grid restore step. There are 59,303 source 
 | `preprocessing/`, `landcover/` | MERIT/REF stack, CRUST1.0 interpolation, majority-resampled GlobeLand30 |
 | `reduction/` | Station inputs, TGF driver, residual labels, height diagnostics |
 | `common/`, `splits/` | Shared cleaning/splitting and 30 exact saved partitions |
-| `cnn/` | Training, 11-configuration ablation, one-hot control, distance study, MC Dropout, heteroscedastic head, regularizer, permutation importance |
+| `cnn/` | Training, 11-configuration ablation, one-hot land cover, distance study, MC Dropout, heteroscedastic head, regularizer, permutation importance |
 | `baselines/` | Covariance estimation, kNN/LSC, timing, cluster-bootstrap distance analysis |
 | `dnn_rtm/`, `dnn_rtm_error/` | Surrogate training/prediction and reviewer-requested error analysis |
 | `figures/` | Figure sources and 576,000-node gravity-field restoration |
@@ -57,11 +57,15 @@ Shell launchers use `PY` to select the Python interpreter.
 ## Reproduction conventions
 
 - Random runs use `norm_stats=per_split`; blocked runs use training statistics.
-- All five seeds occur in the archived paper comparisons. Blocked and one-hot summaries
+- All five seeds occur in the archived paper comparisons. Blocked summaries
   retain all seeds; the historical random-ablation divergence filter is preserved in code
   (no archived random-ablation seed was excluded).
-- Main Table III uses ordinal land cover. D-OH (10 channels) and E-OH (13 channels) are
-  **reviewer-response controls**, with binary channels left unstandardized.
+- GlobeLand30 is represented by eight unstandardized binary channels wherever it is used.
+  A–C retain six input slots with zero, one or two active raster channels. D uses ten slots.
+  E and F1–F6 use thirteen. F3 masks all eight classes together. The same encoding applies
+  to the full model in distance, uncertainty, permutation and regularization analyses.
+- Use a fresh output directory for this version. Public configuration names are stable.
+  Historical run identifiers ending in `_onehot` map to the corresponding unsuffixed names.
 - `random_paper` in archived summaries corresponds to the portable output name `random`.
 - The station table's `height` is the stored approximate ellipsoidal height **H + ζ**;
   TGF uses supplied orthometric H. The named source datum is unspecified; these steps

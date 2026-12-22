@@ -90,61 +90,35 @@ CONFIGS = {
         'active_channels': frozenset({0, 1}),
     },
     'D_dem_ref_lc': {
-        'paper_name': 'DEM + REF + land cover',
-        'active_channels': frozenset({0, 1, 2}),
-    },
-    'E_all': {
-        'paper_name': 'All features',
-        'active_channels': ALL_CHANNEL_INDICES,
-    },
-    'D_dem_ref_lc_onehot': {
         'paper_name': 'DEM + REF + land cover (one-hot)',
         'active_channels': frozenset(range(2 + len(LANDCOVER_ONEHOT_CODES))),
         'landcover_mode': 'mode_onehot',
         'channel_names': ONEHOT_CHANNEL_NAMES[:10],
         'skip_norm_channels': ONEHOT_LC_INDICES,
     },
-    'E_all_onehot': {
+    'E_all': {
         'paper_name': 'All features (land cover one-hot)',
         'active_channels': ONEHOT_ALL_INDICES,
         'landcover_mode': 'mode_onehot',
         'channel_names': ONEHOT_CHANNEL_NAMES,
         'skip_norm_channels': ONEHOT_LC_INDICES,
     },
-    'F_drop_ref': {
-        'paper_name': 'All - REF',
-        'active_channels': ALL_CHANNEL_INDICES - {0},
-    },
-    'F_drop_dem': {
-        'paper_name': 'All - DEM',
-        'active_channels': ALL_CHANNEL_INDICES - {1},
-    },
-    'F_drop_landcover': {
-        'paper_name': 'All - land cover',
-        'active_channels': ALL_CHANNEL_INDICES - {2},
-    },
-    'F_drop_crsthk': {
-        'paper_name': 'All - crust thickness',
-        'active_channels': ALL_CHANNEL_INDICES - {3},
-    },
-    'F_drop_sediment': {
-        'paper_name': 'All - sediment',
-        'active_channels': ALL_CHANNEL_INDICES - {4},
-    },
-    'F_drop_moho': {
-        'paper_name': 'All - Moho',
-        'active_channels': ALL_CHANNEL_INDICES - {5},
-    },
     'G_phys_mse_l01': {
         'paper_name': 'All features + PhysGrad(MSE,lambda=0.1)',
-        'active_channels': ALL_CHANNEL_INDICES,
+        'active_channels': ONEHOT_ALL_INDICES,
+        'channel_names': ONEHOT_CHANNEL_NAMES,
+        'landcover_mode': 'mode_onehot',
+        'skip_norm_channels': ONEHOT_LC_INDICES,
         'use_physics': True,
         'lambda_phys': PHYSICS_DEFAULT_LAMBDA,
         'beta_mode': PHYSICS_BETA_MODE,
     },
     'G_phys_mse_l100': {
         'paper_name': 'All features + PhysGrad(MSE,lambda=100)',
-        'active_channels': ALL_CHANNEL_INDICES,
+        'active_channels': ONEHOT_ALL_INDICES,
+        'channel_names': ONEHOT_CHANNEL_NAMES,
+        'landcover_mode': 'mode_onehot',
+        'skip_norm_channels': ONEHOT_LC_INDICES,
         'use_physics': True,
         'lambda_phys': 100.0,
         'beta_mode': 'fixed',
@@ -152,7 +126,10 @@ CONFIGS = {
     },
     'G_phys_mse_l1000': {
         'paper_name': 'All features + PhysGrad(MSE,lambda=1000)',
-        'active_channels': ALL_CHANNEL_INDICES,
+        'active_channels': ONEHOT_ALL_INDICES,
+        'channel_names': ONEHOT_CHANNEL_NAMES,
+        'landcover_mode': 'mode_onehot',
+        'skip_norm_channels': ONEHOT_LC_INDICES,
         'use_physics': True,
         'lambda_phys': 1000.0,
         'beta_mode': 'fixed',
@@ -160,13 +137,27 @@ CONFIGS = {
     },
     'G_phys_mse_l10000': {
         'paper_name': 'All features + PhysGrad(MSE,lambda=10000)',
-        'active_channels': ALL_CHANNEL_INDICES,
+        'active_channels': ONEHOT_ALL_INDICES,
+        'channel_names': ONEHOT_CHANNEL_NAMES,
+        'landcover_mode': 'mode_onehot',
+        'skip_norm_channels': ONEHOT_LC_INDICES,
         'use_physics': True,
         'lambda_phys': 10000.0,
         'beta_mode': 'fixed',
         'fixed_beta': PHYSICS_FIXED_BETA_SEED42,
     },
 }
+
+# F3 removes the whole land-cover vector, leaving the input width fixed.
+for _name, _removed in {
+    'ref': {0}, 'dem': {1}, 'landcover': set(ONEHOT_LC_INDICES),
+    'crsthk': {10}, 'sediment': {11}, 'moho': {12},
+}.items():
+    CONFIGS[f'F_drop_{_name}'] = {
+        **CONFIGS['E_all'],
+        'paper_name': 'All minus ' + _name,
+        'active_channels': ONEHOT_ALL_INDICES - _removed,
+    }
 
 ABLATION_LADDER = ['A_pos_only', 'B_dem', 'C_dem_ref', 'D_dem_ref_lc', 'E_all']
 LEAVE_ONE_OUT = [k for k in CONFIGS if k.startswith('F_drop_')]

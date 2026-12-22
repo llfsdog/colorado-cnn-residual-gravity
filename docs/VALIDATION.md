@@ -1,6 +1,6 @@
-# Packaging validation — 2026-12-22
+# Packaging validation — 2026-12-23
 
-Checks were performed on this assembled copy with the author's existing input files and
+The one-hot release rechecks the masks, ablation, distance tables and split indices. Unchanged label, surrogate and height checks are retained from the preceding release. Checks used the author's existing input files and
 archived predictions. New outputs were isolated outside the source experiment trees.
 This is not a new GPU training campaign or a full MATLAB resynthesis.
 
@@ -10,8 +10,8 @@ This is not a new GPU training campaign or a full MATLAB resynthesis.
 | Final label reconstruction | 59,303 rows; latitude, longitude, H+ζ, observed gravity, GGM and RTM columns match; residual maximum difference 7.11×10⁻¹⁵ mGal |
 | Cleaning and partitions | 57,114 retained rows; all 30 saved train/validation/test partitions regenerate array-identically and are disjoint within each split |
 | Table III | Re-aggregated 110 archived CNN runs; both final per-seed and 22-row summary tables match |
-| One-hot comparison | Recomputed predictions/metrics and pairing for 20 encoding-control runs plus 40 controls; all three reference comparison tables match |
-| One-hot real rasters | Eight class grids reconstruct the ordinal raster exactly; 10/13-channel selected windows preserve binary values and continuous normalization; CPU forward outputs finite |
+| Regularization | Checked 40 random runs against the matching full model by seed. At λ = 1 m² all five RMSE values decrease. |
+| One-hot real rasters | Eight class grids reconstruct the class-code raster exactly; 10/13-channel selected windows preserve binary values and continuous normalization; CPU forward outputs finite |
 | Distance study | All 75 CNN predictions found for 20 blocked and 5 random splits; repeated 2,000 cluster bootstraps; final five-seed distance tables match |
 | Surrogate error audit | Reproduced 20,000 test rows and 99,494 never-sampled rows; error-table numerical columns match archives; RMSE 0.897484 and 0.939541 mGal |
 | Legacy station expectation | Recomputed roughness-weighted surrogate diagnostic matches archived JSON; this uses the earlier 57,187-station table |

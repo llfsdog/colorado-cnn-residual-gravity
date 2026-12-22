@@ -79,9 +79,9 @@ def binned(P, cal, nb=10):
     e = np.concatenate([p['err'] for p in P])
     s = np.concatenate([p['sig'] * (p['tau'] if cal else 1.0) for p in P])
     cov68 = float(np.mean(np.abs(e) <= s))
-    cov95 = float(np.mean(np.abs(e) <= 1.96 * s))
+    cov95 = float(np.mean(np.abs(e) <= 2.0 * s))
     return xs, ys, dict(sigma_mean=float(s.mean()), rmse=float(np.sqrt(np.mean(e ** 2))), coverage_1sigma=cov68,
-                        coverage_1p96sigma=cov95, n=int(len(e)), bin_sigma=xs.round(3).tolist(), bin_rmse=ys.round(3).tolist())
+                        coverage_2sigma=cov95, n=int(len(e)), bin_sigma=xs.round(3).tolist(), bin_rmse=ys.round(3).tolist())
 
 
 fig = plt.figure(figsize=(DOUBLE, 4.75))
@@ -196,4 +196,4 @@ json.dump(out, open(str(FIG / 'fig7_stats.json'), 'w'), indent=1)
 for kk in ['panel_d_random', 'panel_e_block']:
     for m, v in out[kk].items():
         if isinstance(v, dict):
-            print(kk, m, {x: round(v[x], 3) for x in ['sigma_mean', 'rmse', 'coverage_1sigma', 'coverage_1p96sigma']})
+            print(kk, m, {x: round(v[x], 3) for x in ['sigma_mean', 'rmse', 'coverage_1sigma', 'coverage_2sigma']})

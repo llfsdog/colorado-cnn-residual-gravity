@@ -4,64 +4,106 @@
     {
       "split": "block",
       "seed": 42,
-      "all_four_baselines_match": true
+      "indices_match": true
     },
     {
       "split": "block",
       "seed": 123,
-      "all_four_baselines_match": true
+      "indices_match": true
     },
     {
       "split": "block",
       "seed": 456,
-      "all_four_baselines_match": true
+      "indices_match": true
     },
     {
       "split": "block",
       "seed": 789,
-      "all_four_baselines_match": true
+      "indices_match": true
     },
     {
       "split": "block",
       "seed": 2024,
-      "all_four_baselines_match": true
+      "indices_match": true
     },
     {
       "split": "random",
       "seed": 42,
-      "all_four_baselines_match": true
+      "indices_match": true
     },
     {
       "split": "random",
       "seed": 123,
-      "all_four_baselines_match": true
+      "indices_match": true
     },
     {
       "split": "random",
       "seed": 456,
-      "all_four_baselines_match": true
+      "indices_match": true
     },
     {
       "split": "random",
       "seed": 789,
-      "all_four_baselines_match": true
+      "indices_match": true
     },
     {
       "split": "random",
       "seed": 2024,
-      "all_four_baselines_match": true
+      "indices_match": true
     }
   ],
   "config_checks": [
     {
-      "config": "D_dem_ref_lc_onehot",
+      "config": "D_dem_ref_lc",
       "in_channels": 10,
       "binary_unchanged": true,
       "continuous_array_identical": true,
       "forward_pass_finite": true
     },
     {
-      "config": "E_all_onehot",
+      "config": "E_all",
+      "in_channels": 13,
+      "binary_unchanged": true,
+      "continuous_array_identical": true,
+      "forward_pass_finite": true
+    },
+    {
+      "config": "F_drop_ref",
+      "in_channels": 13,
+      "binary_unchanged": true,
+      "continuous_array_identical": true,
+      "forward_pass_finite": true
+    },
+    {
+      "config": "F_drop_dem",
+      "in_channels": 13,
+      "binary_unchanged": true,
+      "continuous_array_identical": true,
+      "forward_pass_finite": true
+    },
+    {
+      "config": "F_drop_landcover",
+      "in_channels": 13,
+      "binary_unchanged": true,
+      "continuous_array_identical": true,
+      "forward_pass_finite": true
+    },
+    {
+      "config": "F_drop_crsthk",
+      "in_channels": 13,
+      "binary_unchanged": true,
+      "continuous_array_identical": true,
+      "forward_pass_finite": true
+    },
+    {
+      "config": "F_drop_sediment",
+      "in_channels": 13,
+      "binary_unchanged": true,
+      "continuous_array_identical": true,
+      "forward_pass_finite": true
+    },
+    {
+      "config": "F_drop_moho",
       "in_channels": 13,
       "binary_unchanged": true,
       "continuous_array_identical": true,

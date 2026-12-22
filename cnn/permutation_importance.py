@@ -32,6 +32,21 @@ from run_experiment import load_model_any  # noqa: E402
 CHUNK = 512
 
 
+def permutation_groups(cfg):
+    """Permute the complete categorical vector jointly, preserving valid classes."""
+    names = cfg.get('channel_names')
+    if not names:
+        return PERM_GROUPS
+    groups = {
+        'landcover': frozenset(i for i, name in enumerate(names)
+                              if name == 'landcover' or name.startswith('lc_')),
+        'deep': frozenset(i for i, name in enumerate(names)
+                         if name in ('crsthk', 'sediment', 'moho')),
+    }
+    assert groups['landcover'] and groups['deep'], groups
+    return groups
+
+
 def build_inputs(pts, data_configs, ch_mean, ch_std, active, slice_wide):
     proc = ChannelProcessor(slice_wide)
     parts = []
@@ -70,6 +85,8 @@ def main():
     x, y, _, _, _ = load_samples(cfg['sample'])
     orientation = cfg.get('orientation', 'legacy')
     data_configs, _ = load_raster_data(orientation, cfg.get('landcover', 'legacy'))
+    data_configs = data_configs[:cfg.get('in_channels', len(data_configs))]
+    assert len(data_configs) == len(ns['ch_mean_test'])
     check_orientation(x, data_configs, orientation)
 
     pts = x[idx, :3].astype(np.float64)
@@ -80,7 +97,7 @@ def main():
     print(f"{cfg['label']} seed={cfg['seed']} split={cfg['split']} n_test={len(idx)} baseline RMSE={base:.4f}")
 
     rows = []
-    for group, chans in PERM_GROUPS.items():
+    for group, chans in permutation_groups(cfg).items():
         deltas = []
         for rep in range(args.n_perm):
             rng = np.random.default_rng(cfg['seed'] * 10000 + rep)

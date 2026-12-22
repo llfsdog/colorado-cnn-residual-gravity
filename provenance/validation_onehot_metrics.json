@@ -1,233 +1,2874 @@
 {
   "passed": true,
-  "n_new_runs": 20,
-  "original_results_unchanged": "not inferred from timestamps in a portable rerun",
-  "all_five_seeds_retained": true,
-  "sample_md5": "4c2ff5639965e7c11efacf4c18b365a4",
-  "checks": [
-    {
-      "split": "block",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 42,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "block",
-      "config": "E_all_onehot",
-      "seed": 42,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "block",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 123,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "block",
-      "config": "E_all_onehot",
-      "seed": 123,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "block",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 456,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "block",
-      "config": "E_all_onehot",
-      "seed": 456,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "block",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 789,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "block",
-      "config": "E_all_onehot",
-      "seed": 789,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "block",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 2024,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "block",
-      "config": "E_all_onehot",
-      "seed": 2024,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 42,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "E_all_onehot",
-      "seed": 42,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 123,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "E_all_onehot",
-      "seed": 123,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 456,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "E_all_onehot",
-      "seed": 456,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 789,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "E_all_onehot",
-      "seed": 789,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "D_dem_ref_lc_onehot",
-      "seed": 2024,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    },
-    {
-      "split": "random",
-      "config": "E_all_onehot",
-      "seed": 2024,
-      "indices_match": true,
-      "metrics_recomputed": true,
-      "continuous_stats_match": true,
-      "binary_identity_stats": true,
-      "rerun_needed": false,
-      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
-    }
+  "verified": [
+    "learning rate",
+    "active channels",
+    "fixed indices",
+    "normalization mode",
+    "label MD5",
+    "binary scale on land-cover models",
+    "permutation groups on full models"
   ],
-  "reporting_rule": "Use all five prespecified seeds for both split schemes; no R2 or IQR exclusions. The legacy results_master.csv also exposes filtered means, but comparison_summary.csv is the primary all-seed comparison.",
-  "design": "Only land-cover encoding and the required input-channel dimension changed; D=10, E=13. Continuous normalization, training, split indices and labels match the reference settings.",
-  "caveat": "Input channel count also changes first-layer parameter count and seeded initialization; this is an encoding sensitivity control, not a bitwise identical initialization comparison.",
-  "repeat_policy": "Do not rerun or drop seeds because R2 is negative. Repeat only after a detected implementation/data failure; consider distance-bin follow-up only if the blocked D result shows a robust positive reversal."
+  "runs": [
+    {
+      "split": "random_paper",
+      "config": "A_pos_only",
+      "seed": 42,
+      "channels": 6,
+      "active": [],
+      "normalization": "per_split",
+      "lr": 1e-05
+    },
+    {
+      "split": "random_paper",
+      "config": "A_pos_only",
+      "seed": 123,
+      "channels": 6,
+      "active": [],
+      "normalization": "per_split",
+      "lr": 1e-05
+    },
+    {
+      "split": "random_paper",
+      "config": "A_pos_only",
+      "seed": 456,
+      "channels": 6,
+      "active": [],
+      "normalization": "per_split",
+      "lr": 1e-05
+    },
+    {
+      "split": "random_paper",
+      "config": "A_pos_only",
+      "seed": 789,
+      "channels": 6,
+      "active": [],
+      "normalization": "per_split",
+      "lr": 1e-05
+    },
+    {
+      "split": "random_paper",
+      "config": "A_pos_only",
+      "seed": 2024,
+      "channels": 6,
+      "active": [],
+      "normalization": "per_split",
+      "lr": 1e-05
+    },
+    {
+      "split": "random_paper",
+      "config": "B_dem",
+      "seed": 42,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "B_dem",
+      "seed": 123,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "B_dem",
+      "seed": 456,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "B_dem",
+      "seed": 789,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "B_dem",
+      "seed": 2024,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "C_dem_ref",
+      "seed": 42,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "C_dem_ref",
+      "seed": 123,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "C_dem_ref",
+      "seed": 456,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "C_dem_ref",
+      "seed": 789,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "C_dem_ref",
+      "seed": 2024,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "D_dem_ref_lc",
+      "seed": 42,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "D_dem_ref_lc",
+      "seed": 123,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "D_dem_ref_lc",
+      "seed": 456,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "D_dem_ref_lc",
+      "seed": 789,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "D_dem_ref_lc",
+      "seed": 2024,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "E_all",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "E_all",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "E_all",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "E_all",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "E_all",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_ref",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_ref",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_ref",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_ref",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_ref",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_dem",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_dem",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_dem",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_dem",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_dem",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_landcover",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_landcover",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_landcover",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_landcover",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_landcover",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_crsthk",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_crsthk",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_crsthk",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_crsthk",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_crsthk",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_sediment",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_sediment",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_sediment",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_sediment",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_sediment",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_moho",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_moho",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_moho",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_moho",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "random_paper",
+      "config": "F_drop_moho",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "per_split",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "A_pos_only",
+      "seed": 42,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "block",
+      "config": "A_pos_only",
+      "seed": 123,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "block",
+      "config": "A_pos_only",
+      "seed": 456,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "block",
+      "config": "A_pos_only",
+      "seed": 789,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "block",
+      "config": "A_pos_only",
+      "seed": 2024,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "block",
+      "config": "B_dem",
+      "seed": 42,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "B_dem",
+      "seed": 123,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "B_dem",
+      "seed": 456,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "B_dem",
+      "seed": 789,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "B_dem",
+      "seed": 2024,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "C_dem_ref",
+      "seed": 42,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "C_dem_ref",
+      "seed": 123,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "C_dem_ref",
+      "seed": 456,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "C_dem_ref",
+      "seed": 789,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "C_dem_ref",
+      "seed": 2024,
+      "channels": 6,
+      "active": [
+        0,
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc",
+      "seed": 42,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc",
+      "seed": 123,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc",
+      "seed": 456,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc",
+      "seed": 789,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc",
+      "seed": 2024,
+      "channels": 10,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "E_all",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "E_all",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "E_all",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "E_all",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "E_all",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_ref",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_ref",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_ref",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_ref",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_ref",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_dem",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_dem",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_dem",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_dem",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_dem",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_landcover",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_landcover",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_landcover",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_landcover",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_landcover",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_crsthk",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_crsthk",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_crsthk",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_crsthk",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_crsthk",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_sediment",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_sediment",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_sediment",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_sediment",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_sediment",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_moho",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_moho",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_moho",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_moho",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "block",
+      "config": "F_drop_moho",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "A_pos_only",
+      "seed": 42,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "A_pos_only",
+      "seed": 123,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "A_pos_only",
+      "seed": 456,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "A_pos_only",
+      "seed": 789,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "A_pos_only",
+      "seed": 2024,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "B_dem",
+      "seed": 42,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "B_dem",
+      "seed": 123,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "B_dem",
+      "seed": 456,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "B_dem",
+      "seed": 789,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "B_dem",
+      "seed": 2024,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "E_all",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "E_all",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "E_all",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "E_all",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.1",
+      "config": "E_all",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "A_pos_only",
+      "seed": 42,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "A_pos_only",
+      "seed": 123,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "A_pos_only",
+      "seed": 456,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "A_pos_only",
+      "seed": 789,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "A_pos_only",
+      "seed": 2024,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "B_dem",
+      "seed": 42,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "B_dem",
+      "seed": 123,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "B_dem",
+      "seed": 456,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "B_dem",
+      "seed": 789,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "B_dem",
+      "seed": 2024,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "E_all",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "E_all",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "E_all",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "E_all",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.25",
+      "config": "E_all",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "A_pos_only",
+      "seed": 42,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "A_pos_only",
+      "seed": 123,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "A_pos_only",
+      "seed": 456,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "A_pos_only",
+      "seed": 789,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "A_pos_only",
+      "seed": 2024,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "B_dem",
+      "seed": 42,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "B_dem",
+      "seed": 123,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "B_dem",
+      "seed": 456,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "B_dem",
+      "seed": 789,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "B_dem",
+      "seed": 2024,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "E_all",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "E_all",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "E_all",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "E_all",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b0.5",
+      "config": "E_all",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "A_pos_only",
+      "seed": 42,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "A_pos_only",
+      "seed": 123,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "A_pos_only",
+      "seed": 456,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "A_pos_only",
+      "seed": 789,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "A_pos_only",
+      "seed": 2024,
+      "channels": 6,
+      "active": [],
+      "normalization": "train",
+      "lr": 1e-05
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "B_dem",
+      "seed": 42,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "B_dem",
+      "seed": 123,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "B_dem",
+      "seed": 456,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "B_dem",
+      "seed": 789,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "B_dem",
+      "seed": 2024,
+      "channels": 6,
+      "active": [
+        1
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "E_all",
+      "seed": 42,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "E_all",
+      "seed": 123,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "E_all",
+      "seed": 456,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "E_all",
+      "seed": 789,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    },
+    {
+      "split": "dist_b1.0",
+      "config": "E_all",
+      "seed": 2024,
+      "channels": 13,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "normalization": "train",
+      "lr": 0.0001
+    }
+  ]
 }

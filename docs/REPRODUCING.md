@@ -56,10 +56,10 @@ cleaning and split membership before comparing models.
 ## 2. Main CNN and reviewer controls
 
 ```bash
+python cnn/verify_onehot.py
 bash cnn/scripts/run_ablation.sh random
 bash cnn/scripts/run_ablation.sh block
 bash cnn/scripts/run_distance.sh
-bash cnn/scripts/run_onehot.sh
 bash cnn/scripts/run_mc_dropout.sh random
 bash cnn/scripts/run_mc_dropout.sh block
 bash cnn/scripts/run_hetero_block.sh
@@ -68,14 +68,14 @@ bash cnn/scripts/run_permutation.sh
 bash cnn/scripts/run_tables.sh
 ```
 
-Ablation: 11×5 per scheme. Distance: 4×3×5 unbuffered blocked runs. Encoding control:
-2×2×5 additional runs. `run_onehot.sh` summarizes against the completed ordinal baselines.
-`python cnn/verify_onehot.py` checks real rasters, selected windows and saved baseline splits.
+The ablation includes 11 configurations and five seeds per scheme. The distance analysis
+uses four unbuffered block sizes, three configurations and five seeds. The one-hot inputs
+are built automatically for D, E and F. Start with a fresh CRG_RESULTS directory.
 The original regularizer scan has λ=0.1,1,3,10,30,100,1000,10000, with β from the same seed's
 unconstrained E_all model. Do not replace this with historical `G_phys_*` fixed-β presets.
 
 For a small CPU chain check (not a paper result), `bash cnn/scripts/smoke_test.sh` runs one
-epoch on subsets. All archived ablation cells contain five seeds. Blocked/one-hot summaries retain negative R²;
+epoch on subsets. All archived ablation cells contain five seeds. Blocked summaries retain negative R²;
 the historical random-ablation divergence filter is retained (no archived exclusions). Some legacy
 `results_master.csv` columns also report filtered means, which are not the all-seed paper table.
 

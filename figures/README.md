@@ -12,6 +12,7 @@ All paths come from `inputs.py` (raw inputs under `$CRG_DATA`, products of the o
 
 | Figure | Script | Reads | Produced by |
 |---|---|---|---|
+| 2 | `diagrams/fig2_cnn_architecture.py` | Optional output stem, default `Fig2` in the working directory | CNN architecture for E |
 | 3, 4 | `fig3_fig4_inputs.py` | `terrain/Terrain.tiff`, `GlobeLand30/globeland30_mode3s.tif`, `Crust1.0/Colorado3s_*.nc`, `gravity/Colorado_gravity_data.dat`, `naturalearth/*.geojson` | raw data (`landcover/` script for the land-cover raster) |
 | 5 | `fig5_framework.py` | the rasters above, `gravity/Colorado_gravity_data.dat`, `grid_restore/lsc_stations_alldata.npz`, `grid_restore/restored_grid.npz` | `grid_restore/03b_lsc_alldata.py`, `grid_restore/05_restore.py` |
 | 8 | `fig6_accuracy_vs_distance.py` | `baselines/distance/binned_block_pooled.csv`, `binned_random.csv` (baselines fitted to the training points only); `baselines/summary_covariance_per_seed.csv` | `baselines/distance/02_combine.py` (default `--suffix`); `baselines/05_report.py` |

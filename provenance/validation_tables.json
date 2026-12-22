@@ -33,5 +33,23 @@
     "final_5seed_tables_match": true,
     "new_training": false
   },
-  "passed": true
+  "passed": true,
+  "regularization": {
+    "random_runs": 40,
+    "weights": 8,
+    "lambda_1_lower_rmse_seeds": 5
+  },
+  "plots": {
+    "identical_png": [
+      2,
+      5,
+      8,
+      9
+    ],
+    "fig5_uses_source_patch_cache": true
+  },
+  "unchanged_prior_checks": [
+    "height_audit",
+    "dnn_surrogate"
+  ]
 }

@@ -11,10 +11,10 @@ to the author workspace, not required runtime paths. Files with no earlier sourc
 identified as packaging documentation/helpers or newly generated validation records.
 
 Major adaptations: configurable input/output roots; exact saved-split loading; five-seed distance
-defaults; one-hot entries; current plotting sources; missing imports/output-directory fixes;
+defaults; one-hot configurations and grouped masks; current plotting sources; missing imports/output-directory fixes;
 portable MATLAB environment configuration; and clear separation of the final sample from
 historical/conditional diagnostic tables. The terrain preprocessing helper extracts notebook
 cells. Existing author license is unchanged. Training/model/physics kernels were copied directly.
 
 Original result arrays were opened read-only for validation, with separate temporary output
-folders. No original experiment was resubmitted or manuscript file rewritten during packaging.
+folders. Packaging uses the revised manuscript and response and does not launch training.
