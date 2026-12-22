@@ -1,0 +1,5 @@
+radius_km,mean_neighbours,std_windowmean_obs,std_windowmean_null_mean,std_windowmean_null_p95,var_fraction_obs,excess_var_fraction
+5,3.977,0.6098,0.51728,0.52626,0.46422,0.13019
+10,15.815,0.39787,0.23393,0.23817,0.19762,0.1293
+20,62.507,0.29538,0.11481,0.12042,0.10892,0.092465
+33.4,171.29,0.24872,0.068897,0.075473,0.077228,0.071302

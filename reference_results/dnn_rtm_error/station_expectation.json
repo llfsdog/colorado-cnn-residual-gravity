@@ -1,0 +1,41 @@
+{
+ "n_stations": 57187,
+ "res_g_mean": 10.114936559282254,
+ "res_g_std": 3.1498154895831982,
+ "station_roughness_median_m": 243.03839111328125,
+ "test20k": {
+  "station_fraction_per_test_roughness_decile": [
+   0.05,
+   0.0672,
+   0.0865,
+   0.0813,
+   0.14,
+   0.128,
+   0.1306,
+   0.1229,
+   0.1029,
+   0.0905
+  ],
+  "expected_rmse_at_stations": 0.9272556742779127,
+  "expected_mean_e_at_stations": -0.04104050902793468,
+  "rmse_on_set": 0.8974838187372252
+ },
+ "unsampled100k": {
+  "station_fraction_per_test_roughness_decile": [
+   0.0486,
+   0.0626,
+   0.0895,
+   0.0833,
+   0.144,
+   0.1256,
+   0.1313,
+   0.1207,
+   0.102,
+   0.0925
+  ],
+  "expected_rmse_at_stations": 0.9661426281786212,
+  "expected_mean_e_at_stations": -0.027662524817325493,
+  "rmse_on_set": 0.9395414985552889
+ },
+ "median_roughness_test20k_m": 209.1071375
+}

@@ -1,0 +1,93 @@
+{
+  "sample_md5": "4c2ff5639965e7c11efacf4c18b365a4",
+  "split_checks": [
+    {
+      "split": "block",
+      "seed": 42,
+      "all_four_baselines_match": true
+    },
+    {
+      "split": "block",
+      "seed": 123,
+      "all_four_baselines_match": true
+    },
+    {
+      "split": "block",
+      "seed": 456,
+      "all_four_baselines_match": true
+    },
+    {
+      "split": "block",
+      "seed": 789,
+      "all_four_baselines_match": true
+    },
+    {
+      "split": "block",
+      "seed": 2024,
+      "all_four_baselines_match": true
+    },
+    {
+      "split": "random",
+      "seed": 42,
+      "all_four_baselines_match": true
+    },
+    {
+      "split": "random",
+      "seed": 123,
+      "all_four_baselines_match": true
+    },
+    {
+      "split": "random",
+      "seed": 456,
+      "all_four_baselines_match": true
+    },
+    {
+      "split": "random",
+      "seed": 789,
+      "all_four_baselines_match": true
+    },
+    {
+      "split": "random",
+      "seed": 2024,
+      "all_four_baselines_match": true
+    }
+  ],
+  "config_checks": [
+    {
+      "config": "D_dem_ref_lc_onehot",
+      "in_channels": 10,
+      "binary_unchanged": true,
+      "continuous_array_identical": true,
+      "forward_pass_finite": true
+    },
+    {
+      "config": "E_all_onehot",
+      "in_channels": 13,
+      "binary_unchanged": true,
+      "continuous_array_identical": true,
+      "forward_pass_finite": true
+    }
+  ],
+  "raster_codes": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    80,
+    90
+  ],
+  "pixels_per_class": {
+    "10": 252908,
+    "20": 266238,
+    "30": 485588,
+    "40": 482214,
+    "50": 9550,
+    "60": 5631,
+    "80": 21895,
+    "90": 31176
+  },
+  "background_pixels": 0,
+  "passed": true
+}

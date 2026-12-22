@@ -1,0 +1,67 @@
+{
+  "mc_dir": "revision_jstars/cnn_blocked/results_v2labels/block/B_dem_hetero/seed_2024/Uniform_Weights/mc_dropout",
+  "sigma_key": "sigma_epi",
+  "n_val": 1707,
+  "n_test": 9052,
+  "objective": "mean_b (RMSE_b - mean sigma_b)^2 over 10 sigma-quantile bins",
+  "tau_bounds": [
+    0.05,
+    20.0
+  ],
+  "tau_val": 6.486318004149438,
+  "tau_val_objective_on_val": 0.29827123325052834,
+  "tau_val_nll": 6.990083737088806,
+  "tau_test_LEAKY_reference": 7.105403183559297,
+  "tau_test_objective_on_test": 0.36799070018754027,
+  "val_raw": {
+    "binned_objective": 7.151063660971154,
+    "coverage_68": 0.14528412419449327,
+    "coverage_95": 0.28939660222612773,
+    "nll": 24.554380978648545,
+    "sigma_mean": 0.4637378315235623,
+    "rmse": 3.1415648992755223,
+    "pearson_sigma_abs_error": 0.20035852272125934,
+    "spearman_sigma_abs_error": 0.08550948849119433
+  },
+  "test_raw": {
+    "binned_objective": 9.014041409561198,
+    "coverage_68": 0.14206805125939018,
+    "coverage_95": 0.26767565178965974,
+    "nll": 30.542274900594442,
+    "sigma_mean": 0.4713382091895042,
+    "rmse": 3.475403462998493,
+    "pearson_sigma_abs_error": 0.1017721133167972,
+    "spearman_sigma_abs_error": 0.10156890794604649
+  },
+  "test_tau_val": {
+    "binned_objective": 0.45688827134696935,
+    "coverage_68": 0.6560980998674326,
+    "coverage_95": 0.8969288555015467,
+    "nll": 2.7364710917810813,
+    "sigma_mean": 3.0572495123094354,
+    "rmse": 3.475403462998493,
+    "pearson_sigma_abs_error": 0.10177211331679721,
+    "spearman_sigma_abs_error": 0.10156890794604649
+  },
+  "test_tau_val_nll": {
+    "binned_objective": 0.3710752669814015,
+    "coverage_68": 0.68194874060981,
+    "coverage_95": 0.9169244365885992,
+    "nll": 2.710879483587812,
+    "sigma_mean": 3.2946935507241153,
+    "rmse": 3.475403462998493,
+    "pearson_sigma_abs_error": 0.10177211331679717,
+    "spearman_sigma_abs_error": 0.10156890794604649
+  },
+  "test_tau_test_LEAKY": {
+    "binned_objective": 0.36799070018754027,
+    "coverage_68": 0.6896818382677862,
+    "coverage_95": 0.9217852408307556,
+    "nll": 2.7072122362174267,
+    "sigma_mean": 3.349048012108241,
+    "rmse": 3.475403462998493,
+    "pearson_sigma_abs_error": 0.1017721133167972,
+    "spearman_sigma_abs_error": 0.10156890794604649
+  },
+  "test_pearson_sigma_roughness": 0.3080617885788952
+}

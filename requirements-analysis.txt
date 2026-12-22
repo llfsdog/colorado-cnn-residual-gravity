@@ -1,0 +1,17 @@
+# Reference methods, reduction, DNN-RTM error, land cover and figures; versions used for the paper
+# Python 3.10.19
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+rasterio==1.4.3
+pyproj==3.6.1
+shapely==2.1.2
+numba==0.62.1
+matplotlib==3.10.7
+pillow==11.1.0
+# Fig. 5 raster loader
+netCDF4
+tifffile
+h5py
+xarray

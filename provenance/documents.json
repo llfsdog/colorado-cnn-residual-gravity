@@ -1,0 +1,17 @@
+{
+  "assembled": "2026-12-22",
+  "documents": [
+    {
+      "source": "revision_jstars/submission_jstars_20261215_onehot/JSTARS_manuscript_12-19_final.docx",
+      "bytes": 22527695,
+      "sha256": "d80a92633421f771b56fe988da45c35746e9c58b27f71b5ed2815fe7da54929a",
+      "included": false
+    },
+    {
+      "source": "revision_jstars/submission_jstars_20261215_onehot/Response_to_Reviewers.docx",
+      "bytes": 29665,
+      "sha256": "b0239344fdfc33954e7d545d0378b35096841dcfd0ee4433b4e0801cba068023",
+      "included": false
+    }
+  ]
+}

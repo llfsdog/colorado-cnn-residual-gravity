@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-22",
+  "note": "Source paths are relative to the author workspace; external/ identifies separately installed dependencies, not a path required by code. No input listed here is bundled.",
+  "files": [
+    {
+      "path": "sample.csv",
+      "source": "revision_jstars/rtm_recompute/provisional/sample_v2_oldorthoRTM.csv",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 7074320,
+      "sha256": "a8e7c99594c139bb3280006395ca4d442beec9711cebec58bdefa7d83fca7bb2"
+    },
+    {
+      "path": "gravity/Colorado_gravity_data.dat",
+      "source": "data/gravity/Colorado_gravity_data.dat",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 3143820,
+      "sha256": "75dc1322d6cbeeb72a82cea5ca85822442b43700b50a158c1c7ecbe945b1f095"
+    },
+    {
+      "path": "ggm/caculate_points_ell_h.dat",
+      "source": "external/GrafLab/caculate_points_ell_h.dat",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 2312817,
+      "sha256": "50ce782ebce14748bbe7dff757f4ed32c5df33f779d661779b6fa3d50b3665a8"
+    },
+    {
+      "path": "ggm/Colorado_obsrvd_points_height_anomaly.txt",
+      "source": "external/GrafLab/output/Colorado_obsrvd_points_height_anomaly.txt",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 4744240,
+      "sha256": "fbf3e09a5666eb6ad954a7ea7cd560ced131eaa9ccb4854bac9065f89376efec"
+    },
+    {
+      "path": "ggm/caculate_points_ell_h_g_sa_n2159_lon_249_259_lat_34_41.txt",
+      "source": "data/gravity/caculate_points_ell_h_g_sa_n2159_lon_249_259_lat_34_41.txt",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 4744240,
+      "sha256": "a0b14cef1496c7d1005984bab7edde6a95e6e79b92eb19a69e6210aea2122810"
+    },
+    {
+      "path": "rtm/W110N35_dg.dat",
+      "source": "data/gravity/W110N35_dg.dat",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 6760542,
+      "sha256": "3ab3c0fdd6ad577301d3ce947d4cb639ee81dfa826fb2a786598c1df3a03043f"
+    },
+    {
+      "path": "terrain/Terrain.tiff",
+      "source": "data/terrain/Terrain.tiff",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 3732480644,
+      "sha256": "ad4b22a2bc3b2b06b61d3d9fee9afa8d767675dd6625db22eeb20a296d8135c8"
+    },
+    {
+      "path": "GlobeLand30/globeland30_mode3s.tif",
+      "source": "revision_jstars/landcover/globeland30_mode3s.tif",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 155574366,
+      "sha256": "e543d0fb6e9b93494a0dd98e1822d587e8ad4db47a3f01e32a92d58c6ede96ca"
+    },
+    {
+      "path": "GlobeLand30/globeland30_mosaic_30m.tif",
+      "source": "data/GlobalLand30/mosaic_result.tif",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 54010745,
+      "sha256": "489e34652aab9e340a6d2d8773f5127d0452b80e9ad1dcc8a085b03f771d64f2"
+    },
+    {
+      "path": "Crust1.0/Colorado3s_crsthk.nc",
+      "source": "data/Crust1.0/Colorado3s_crsthk.nc",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 1244368972,
+      "sha256": "73e724b929cc10b7d65ca5e9a83bf4eeef294210751ea2bfb409ddc2878db3dd"
+    },
+    {
+      "path": "Crust1.0/Colorado3s_sedthk.nc",
+      "source": "data/Crust1.0/Colorado3s_sedthk.nc",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 1244368972,
+      "sha256": "5dd69d972998a5e8bbc2e4cae0e863a0e5c8eeac802dcc40adc1c6f43ca9ebdf"
+    },
+    {
+      "path": "Crust1.0/Colorado3s_depthtomoho.nc",
+      "source": "data/Crust1.0/Colorado3s_depthtomoho.nc",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 1244368972,
+      "sha256": "5e95d8b01604354ed357b7338e87606444bed8236ef74a0c30966e24d0952e6a"
+    },
+    {
+      "path": "dnn_rtm/PredRTM_Gravity_anomaly.csv",
+      "source": "restore/PredRTM_Gravity_anomaly.csv",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 45361184,
+      "sha256": "17530bd5e7ae3d7a1387f2d2aa17367f2ed16d04a835e086e3267ccb1fd15f32"
+    },
+    {
+      "path": "dnn_rtm/Input_Data_Ground.txt",
+      "source": "Colorado-rtm-dnn/data/Input_Data_Ground.txt",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 16103571,
+      "sha256": "0b7401ed99ca7e7d1abd8fc6f23deae684ff9b8f817d7b195f8e63970127f567"
+    },
+    {
+      "path": "reduction/sample_legacy_ellRTM.csv",
+      "source": "data/sample.csv",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 7459711,
+      "sha256": "a36b1c31ec59f35a040a00d502d56f96f74296d5a618b01c494d390acb16a780"
+    },
+    {
+      "path": "reduction/final/sample_v3_orthoH_final.csv",
+      "source": "revision_jstars/rtm_recompute/final/sample_v3_orthoH_final.csv",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 7074318,
+      "sha256": "79afbdbf36533032e68ac4ac039570169d7a95b536d539f81e43dc3199ae4c72"
+    },
+    {
+      "path": "reduction/analysis/n_minus_zeta_stations.csv",
+      "source": "revision_jstars/rtm_recompute/analysis/n_minus_zeta_stations.csv",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 9238441,
+      "sha256": "17213c7c3ad327f09b9fa55d6d24e40bb7599977815f7097e884b3f1253ffbea"
+    },
+    {
+      "path": "dnn_rtm/colorado_test_actual.txt",
+      "source": "Colorado-rtm-dnn/program/colorado_test_actual.txt",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 530982,
+      "sha256": "b4f47dae87e628d7f089a0bdf5340eb9808683c02cefc5aa4471b40309f9649a"
+    },
+    {
+      "path": "dnn_rtm/colorado_test_data_with_predictions.csv",
+      "source": "Colorado-rtm-dnn/program/colorado_test_data_with_predictions.csv",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 765856,
+      "sha256": "3a56b42724d9191c8b6162cfb7d62d2efb7e55ce8c69ae36a49ce735d4a83a22"
+    },
+    {
+      "path": "dnn_rtm/colorado_predictions_dnn.txt",
+      "source": "Colorado-rtm-dnn/program/colorado_predictions_dnn.txt",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 530795,
+      "sha256": "e564b66876e6be68465daf70437e0470c42f1c0d8cced6ca1b7df3dbfc0d7b37"
+    },
+    {
+      "path": "dnn_rtm/colorado_predictions_dnn_pro.txt",
+      "source": "Colorado-rtm-dnn/program/colorado_predictions_dnn_pro.txt",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 531519,
+      "sha256": "d08f72ecad8266a941b33b0124d3549d2bfefad5c6a5f3e89405d57ab940d52d"
+    },
+    {
+      "path": "dnn_rtm/colorado_model_dnn_pro.keras",
+      "source": "Colorado-rtm-dnn/program/colorado_model_dnn_pro.keras",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 1356656,
+      "sha256": "b2cd35965e88f6d1e35602d8850bc2d23c0cbdb7c4b0310b6a45834c3effa324"
+    },
+    {
+      "path": "dnn_rtm/colorado_model_dnn.keras",
+      "source": "Colorado-rtm-dnn/program/colorado_model_dnn.keras",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 4036248,
+      "sha256": "e7f7791aaaf7bf413aeffc90e6c708d0062e15b462ca734e8be5e253cc5d1ae1"
+    },
+    {
+      "path": "dnn_rtm/colorado_scaler.pkl",
+      "source": "Colorado-rtm-dnn/program/colorado_scaler.pkl",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 828,
+      "sha256": "34976dcb9cedc5780a75960e29b4038630a0b533626a3186f7c810bb2958547b"
+    },
+    {
+      "path": "height_sensitivity/us_nga_egm96_15.tif",
+      "source": "revision_jstars/height_datum_sensitivity_20261221/inputs/us_nga_egm96_15.tif",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 2710815,
+      "sha256": "db493027562c9b004d7220fa881f5603adada4e1c5029b933fa7de4547b0e78d"
+    },
+    {
+      "path": "height_sensitivity/us_noaa_g2018u0.tif",
+      "source": "revision_jstars/height_datum_sensitivity_20261221/inputs/us_noaa_g2018u0.tif",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 16742155,
+      "sha256": "fa9a407ac7ee3f5a3694008e4bcd09ce9cc250452f0c3b11700a4960340abce2"
+    },
+    {
+      "path": "ggm/eigen-6c4.gfc",
+      "source": "external/GrafLab/eigen-6c4.gfc",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 177702723,
+      "sha256": "2ac274a66a25fb25bdddcec7074669867939345ad003bbc1ece3967450d48dc1"
+    },
+    {
+      "path": "rtm/W110N35_dg_ell_h.dat",
+      "source": "data/gravity/W110N35_dg_ell_h.dat",
+      "included": false,
+      "exists_in_author_workspace": true,
+      "bytes": 6701239,
+      "sha256": "7ca2bfece0c13c11a46d3ed0ad6c7e1e07664469d14c13f8ae3026ea726f1a4c"
+    },
+    {
+      "path": "dnn_rtm/PredRTM_Data_Ground.txt",
+      "included": false,
+      "source": "Five feature columns of archived restore/PredRTM_Gravity_anomaly.csv; original pre-prediction file not located",
+      "columns": [
+        "z1_lon",
+        "z1_lat",
+        "z1_ref",
+        "z1_h",
+        "z1_slope"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# CNN experiments (cnn/, common/, splits/); versions used for the paper
+# Python 3.8.18
+torch==2.1.0
+numpy==1.24.4
+scipy==1.10.1
+pandas==2.0.3
+scikit-learn==1.3.2
+netCDF4==1.7.2
+tifffile==2023.7.10
+matplotlib==3.7.5
+seaborn==0.13.2

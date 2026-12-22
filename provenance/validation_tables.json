@@ -1,0 +1,37 @@
+{
+  "ablation": {
+    "runs": 110,
+    "table_rows": 22,
+    "reference_tables_match": true
+  },
+  "height_audit": {
+    "station_pairs": 2000,
+    "archived_summaries_match": true,
+    "new_physical_synthesis": false
+  },
+  "dnn_surrogate": {
+    "test20k": {
+      "n": 20000,
+      "rmse_mGal": 0.8974838187372252,
+      "archived_table_match": true,
+      "unused_legacy_column_omitted": "rough_papercode (old mirrored-raster roughness diagnostic)"
+    },
+    "unsampled100k": {
+      "n": 99494,
+      "rmse_mGal": 0.9395414985552889,
+      "archived_table_match": true,
+      "unused_legacy_column_omitted": "rough_papercode (old mirrored-raster roughness diagnostic)"
+    },
+    "station_expectation_matches": true,
+    "weights_retrained": false
+  },
+  "distance": {
+    "cnn_runs_checked": 75,
+    "blocked_splits": 20,
+    "random_splits": 5,
+    "bootstrap_replicates": 2000,
+    "final_5seed_tables_match": true,
+    "new_training": false
+  },
+  "passed": true
+}

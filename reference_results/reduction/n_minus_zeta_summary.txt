@@ -1,0 +1,43 @@
+=== N - zeta at the 59,303 NGS stations (H&M 1967 Eq. 8-102) ===
+free-air anomaly dg_FA = g - gamma0_WGS84(phi) + 0.3086 H ; max|dg_FA - Colorado_free_air_anomaly.txt col6| = 5.00e-07 mGal
+2*pi*G*rho = 0.11197 mGal/m (rho=2670 kg/m^3, G=6.67430e-11)
+H [m]            : mean=+2124.3024 std=577.3400 min=+950.4000 p1=+1131.4000 median=+2022.8000 p99=+3771.5560 max=+4399.2000
+zeta [m] (GrafLab EIGEN-6C4 0-2190): mean=-17.4965 std=3.2991 min=-26.3498 p1=-24.4297 median=-18.1587 p99=-11.3996 max=-11.1677
+dg_FA [mGal]     : mean=+5.7294 std=38.3341 min=-165.3308 p1=-68.8432 median=-1.4473 p99=+123.5033 max=+213.4153
+dg_B  [mGal]     : mean=-232.1260 std=40.8424 min=-371.1741 p1=-327.3135 median=-228.1972 p99=-133.3758 max=-103.5243
+N - zeta [m]     : mean=-0.5233 std=0.2253 min=-1.6454 p1=-1.2055 median=-0.4659 p99=-0.1572 max=-0.1267
+|N - zeta| > 0.3 m: 88.3% ; > 0.5 m: 43.94% ; > 0.7 m: 20.99%
+0.3086*(N-zeta) [mGal]: mean=-0.1615 std=0.0695 min=-0.5078 p1=-0.3720 median=-0.1438 p99=-0.0485 max=-0.0391
+  sign: h_used = H + zeta = h_true - (N - zeta); g_2159 evaluated too low by (N-zeta) when N-zeta>0,
+  i.e. error in res_g = -[g_2159(h_used) - g_2159(h_true)] ~= -0.3086*(N-zeta) (normal free-air gradient)
+  |0.3086(N-zeta)| percentile 50: 0.1438 mGal
+  |0.3086(N-zeta)| percentile 90: 0.2559 mGal
+  |0.3086(N-zeta)| percentile 99: 0.3720 mGal
+
+=== Station heights vs MERIT (orthometric, EGM96) at the stations (bilinear 3") ===
+H - DEM [m]      : mean=-2.7333 std=18.8000 min=-803.4640 p1=-59.4568 median=-1.8080 p99=+39.7068 max=+543.4000
+h - DEM [m]      : mean=-20.2298 std=18.9698 min=-818.3940 p1=-76.9760 median=-19.8270 p99=+24.5105 max=+531.8340   (h = H + zeta used in the May-2026 RTM run)
+H - REF(MERIT_2160) [m]: mean=-22.5987 std=124.6870 min=-1065.0328 p1=-423.8747 median=-12.9647 p99=+415.6240 max=+1127.1222
+h below REF (harmonic-correction branch in TC_GUI): 73.98% of stations; H below REF: 60.74%
+h below DEM: 95.7% ; H below DEM: 69.1%
+RTM elevation DEM-REF [m]: mean=-19.8654 std=119.9765 min=-817.4571 p1=-410.5080 median=-10.8603 p99=+398.7284 max=+1087.4654
+roughness (std of 3" DEM, 11x11) [m]: mean=+17.0723 std=19.4137 min=+0.0000 p1=+0.4979 median=+9.1246 p99=+87.5155 max=+182.1681
+
+=== Correlations of N - zeta (Pearson r / Spearman rho) ===
+  corr(N-zeta, H                           ) r=-0.971  rho=-0.975
+  corr(N-zeta, DEM-REF (RTM elevation)     ) r=-0.048  rho=+0.077
+  corr(N-zeta, |DEM-REF|                   ) r=-0.496  rho=-0.420
+  corr(N-zeta, roughness (local std)       ) r=-0.489  rho=-0.401
+  corr(N-zeta, dg_B                        ) r=+0.917  rho=+0.918
+  corr(N-zeta, rtm_ga (current, h-based)   ) r=+0.019  rho=+0.043
+  corr(N-zeta, rtm_ga (Dec-2024, H-based)  ) r=+0.073  rho=+0.111
+  corr(N-zeta, res_g (current sample.csv)  ) r=+0.008  rho=+0.046
+  N-zeta after removing a quadratic in H: std=0.0522 m ; corr with roughness r=+0.014, with DEM-REF r=+0.277
+
+=== N - zeta by height band ===
+  H    0-1500 m: n=  6689  N-zeta mean=-0.233 m  min=-0.383  0.3086(N-zeta) mean=-0.072 mGal
+  H 1500-2000 m: n= 22048  N-zeta mean=-0.383 m  min=-0.697  0.3086(N-zeta) mean=-0.118 mGal
+  H 2000-2500 m: n= 15228  N-zeta mean=-0.552 m  min=-0.810  0.3086(N-zeta) mean=-0.170 mGal
+  H 2500-3000 m: n= 11382  N-zeta mean=-0.753 m  min=-1.061  0.3086(N-zeta) mean=-0.232 mGal
+  H 3000-3500 m: n=  2678  N-zeta mean=-0.941 m  min=-1.215  0.3086(N-zeta) mean=-0.290 mGal
+  H 3500-5000 m: n=  1278  N-zeta mean=-1.206 m  min=-1.645  0.3086(N-zeta) mean=-0.372 mGal

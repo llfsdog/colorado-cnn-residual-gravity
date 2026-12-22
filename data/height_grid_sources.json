@@ -1,0 +1,26 @@
+[
+  {
+    "name": "us_nga_egm96_15.tif",
+    "url": "https://cdn.proj.org/us_nga_egm96_15.tif",
+    "bytes": 2710815,
+    "sha256": "db493027562c9b004d7220fa881f5603adada4e1c5029b933fa7de4547b0e78d"
+  },
+  {
+    "name": "us_noaa_g2018u0.tif",
+    "url": "https://cdn.proj.org/us_noaa_g2018u0.tif",
+    "bytes": 16742155,
+    "sha256": "fa9a407ac7ee3f5a3694008e4bcd09ce9cc250452f0c3b11700a4960340abce2"
+  },
+  {
+    "name": "us_nga_README.txt",
+    "url": "https://raw.githubusercontent.com/OSGeo/PROJ-data/master/us_nga/us_nga_README.txt",
+    "bytes": 1090,
+    "sha256": "73bf524a13a3b38b27ab3f1748128445aed1d247ab87e4312b84fa58a085ac12"
+  },
+  {
+    "name": "us_noaa_README.txt",
+    "url": "https://raw.githubusercontent.com/OSGeo/PROJ-data/master/us_noaa/us_noaa_README.txt",
+    "bytes": 19653,
+    "sha256": "38561c43f20756a77d33406c54cda8c250d18b6b30bff1e00ff51578e3682723"
+  }
+]

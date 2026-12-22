@@ -1,0 +1,309 @@
+{
+  "python_syntax": 74,
+  "shell_syntax": 13,
+  "sample_sha256": "a8e7c99594c139bb3280006395ca4d442beec9711cebec58bdefa7d83fca7bb2",
+  "cleaned_stations": 57114,
+  "splits": [
+    {
+      "name": "block",
+      "seed": 123,
+      "counts": [
+        23428,
+        3916,
+        12813
+      ],
+      "exact": true
+    },
+    {
+      "name": "block",
+      "seed": 2024,
+      "counts": [
+        32154,
+        1707,
+        9052
+      ],
+      "exact": true
+    },
+    {
+      "name": "block",
+      "seed": 42,
+      "counts": [
+        30140,
+        1041,
+        14731
+      ],
+      "exact": true
+    },
+    {
+      "name": "block",
+      "seed": 456,
+      "counts": [
+        22995,
+        2476,
+        16929
+      ],
+      "exact": true
+    },
+    {
+      "name": "block",
+      "seed": 789,
+      "counts": [
+        32763,
+        1667,
+        10538
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.1",
+      "seed": 123,
+      "counts": [
+        40262,
+        4470,
+        12382
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.1",
+      "seed": 2024,
+      "counts": [
+        41086,
+        4842,
+        11186
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.1",
+      "seed": 42,
+      "counts": [
+        39864,
+        5900,
+        11350
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.1",
+      "seed": 456,
+      "counts": [
+        43385,
+        3823,
+        9906
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.1",
+      "seed": 789,
+      "counts": [
+        40280,
+        4478,
+        12356
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.25",
+      "seed": 123,
+      "counts": [
+        42557,
+        3591,
+        10966
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.25",
+      "seed": 2024,
+      "counts": [
+        37791,
+        7469,
+        11854
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.25",
+      "seed": 42,
+      "counts": [
+        38737,
+        5174,
+        13203
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.25",
+      "seed": 456,
+      "counts": [
+        40811,
+        5244,
+        11059
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.25",
+      "seed": 789,
+      "counts": [
+        40372,
+        7401,
+        9341
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.5",
+      "seed": 123,
+      "counts": [
+        42861,
+        4282,
+        9971
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.5",
+      "seed": 2024,
+      "counts": [
+        38793,
+        1897,
+        16424
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.5",
+      "seed": 42,
+      "counts": [
+        37174,
+        3567,
+        16373
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.5",
+      "seed": 456,
+      "counts": [
+        39209,
+        4373,
+        13532
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b0.5",
+      "seed": 789,
+      "counts": [
+        37975,
+        3290,
+        15849
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b1.0",
+      "seed": 123,
+      "counts": [
+        38699,
+        3216,
+        15199
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b1.0",
+      "seed": 2024,
+      "counts": [
+        33906,
+        10386,
+        12822
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b1.0",
+      "seed": 42,
+      "counts": [
+        36320,
+        12644,
+        8150
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b1.0",
+      "seed": 456,
+      "counts": [
+        47066,
+        4794,
+        5254
+      ],
+      "exact": true
+    },
+    {
+      "name": "dist_b1.0",
+      "seed": 789,
+      "counts": [
+        39336,
+        12750,
+        5028
+      ],
+      "exact": true
+    },
+    {
+      "name": "random",
+      "seed": 123,
+      "counts": [
+        41121,
+        4570,
+        11423
+      ],
+      "exact": true
+    },
+    {
+      "name": "random",
+      "seed": 2024,
+      "counts": [
+        41121,
+        4570,
+        11423
+      ],
+      "exact": true
+    },
+    {
+      "name": "random",
+      "seed": 42,
+      "counts": [
+        41121,
+        4570,
+        11423
+      ],
+      "exact": true
+    },
+    {
+      "name": "random",
+      "seed": 456,
+      "counts": [
+        41121,
+        4570,
+        11423
+      ],
+      "exact": true
+    },
+    {
+      "name": "random",
+      "seed": 789,
+      "counts": [
+        41121,
+        4570,
+        11423
+      ],
+      "exact": true
+    }
+  ],
+  "passed": true
+}

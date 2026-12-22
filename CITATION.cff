@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using this research code; publication metadata can be added after acceptance."
+type: software
+title: "Colorado residual-gravity benchmark: manuscript and reviewer-response code"
+version: "2026.12.22"
+date-released: "2026-12-22"
+license: MIT
+authors:
+  - family-names: Zhang
+    given-names: Baoyu
+  - family-names: Yang
+    given-names: Meng
+  - family-names: Zhang
+    given-names: Wanfeng
+  - family-names: Li
+    given-names: Weikai
+  - family-names: Feng
+    given-names: Wei
+  - family-names: Yuan
+    given-names: Yuan
+  - family-names: Zhong
+    given-names: Min
+repository-code: "https://github.com/llfsdog/colorado-cnn-residual-gravity"

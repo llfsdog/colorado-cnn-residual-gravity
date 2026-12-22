@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "n_stations": 59303,
+  "max_absolute_difference": {
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "height": 0.0,
+    "g": 0.0,
+    "rtm_ga": 0.0,
+    "g_2159": 0.0,
+    "res_g": 7.105427357601002e-15,
+    "RTM": 0.0
+  },
+  "onehot_reference_tables_match": 3,
+  "note": "normal_gravity auxiliary column is not used by the CNN and is not part of this comparison"
+}

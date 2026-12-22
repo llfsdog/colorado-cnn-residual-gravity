@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-22",
+  "passed": true,
+  "python_syntax_files": 74,
+  "shell_syntax_files": 13,
+  "local_document_links": 17,
+  "original_source_files_unchanged": 269,
+  "symlinks": 0,
+  "files_over_50MiB": 0,
+  "private_server_paths": 0,
+  "credential_pattern_matches": 0,
+  "matlab_execution_tested": false,
+  "gpu_training_repeated": false
+}

@@ -1,0 +1,233 @@
+{
+  "passed": true,
+  "n_new_runs": 20,
+  "original_results_unchanged": "not inferred from timestamps in a portable rerun",
+  "all_five_seeds_retained": true,
+  "sample_md5": "4c2ff5639965e7c11efacf4c18b365a4",
+  "checks": [
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 42,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "block",
+      "config": "E_all_onehot",
+      "seed": 42,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 123,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "block",
+      "config": "E_all_onehot",
+      "seed": 123,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 456,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "block",
+      "config": "E_all_onehot",
+      "seed": 456,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 789,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "block",
+      "config": "E_all_onehot",
+      "seed": 789,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "block",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 2024,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "block",
+      "config": "E_all_onehot",
+      "seed": 2024,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 42,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "E_all_onehot",
+      "seed": 42,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 123,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "E_all_onehot",
+      "seed": 123,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 456,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "E_all_onehot",
+      "seed": 456,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 789,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "E_all_onehot",
+      "seed": 789,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "D_dem_ref_lc_onehot",
+      "seed": 2024,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    },
+    {
+      "split": "random",
+      "config": "E_all_onehot",
+      "seed": 2024,
+      "indices_match": true,
+      "metrics_recomputed": true,
+      "continuous_stats_match": true,
+      "binary_identity_stats": true,
+      "rerun_needed": false,
+      "review": "Finite predictions and independently recomputed metrics; same labels, split indices, physical normalization and training settings. No implementation/data failure detected."
+    }
+  ],
+  "reporting_rule": "Use all five prespecified seeds for both split schemes; no R2 or IQR exclusions. The legacy results_master.csv also exposes filtered means, but comparison_summary.csv is the primary all-seed comparison.",
+  "design": "Only land-cover encoding and the required input-channel dimension changed; D=10, E=13. Continuous normalization, training, split indices and labels match the reference settings.",
+  "caveat": "Input channel count also changes first-layer parameter count and seeded initialization; this is an encoding sensitivity control, not a bitwise identical initialization comparison.",
+  "repeat_policy": "Do not rerun or drop seeds because R2 is negative. Repeat only after a detected implementation/data failure; consider distance-bin follow-up only if the blocked D result shows a robust positive reversal."
+}
